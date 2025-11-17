@@ -1,0 +1,20 @@
+http://localhost:3000/
+
+###
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email":"srimani123@gmail.com",
+    "password":"srimani"
+}
+
+###
+POST http://localhost:3000/auth/signup
+Content-Type: application/json
+
+{
+    "email":"srimani123@gmail.com",
+    "name":"srimani",
+    "password":"srimani"
+}

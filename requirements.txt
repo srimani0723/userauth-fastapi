@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+passlib[argon2]
+python-jose
+pydantic
+dotenv
+passlib
